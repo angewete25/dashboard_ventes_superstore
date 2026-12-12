@@ -4,7 +4,7 @@ Tableau de bord interactif pour suivre les ventes d'une entreprise de retail (20
 
 ## Aperçu
 ![Dashboard](dashboard_apercu.png)
-![Dashboard filtré sur 2018](dashboard_filtre_2018.png)
+![Dashboard filtré sur 2018](dashbord_filtre_2018.png)
 
 ## Indicateurs clés
 - Chiffre d'affaires total : 2,26 M
